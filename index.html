@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahek Panchal | Portfolio</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Mahek Panchal home">MP</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main id="home">
+      <section class="hero section">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">Information Technology Engineering Student</p>
+          <h1>Mahek Panchal</h1>
+          <p class="hero-copy">
+            I build responsive, database-driven web applications with clean interfaces, practical workflows, and secure backend logic.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="assets/MAHEK-CV.pdf" target="_blank" rel="noreferrer">Open Resume</a>
+          </div>
+        </div>
+        <div class="hero-panel reveal">
+          <span>Ahmedabad, Gujarat</span>
+          <strong>React + Python + MySQL</strong>
+          <p>Academic projects, hackathon experience, and full-stack problem solving.</p>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About</p>
+          <h2>Curious developer with a practical product mindset.</h2>
+        </div>
+        <div class="about-grid">
+          <p class="lead reveal">
+            I am a motivated IT student at JG University, Ahmedabad, currently pursuing Integrated M.Sc. Information Technology. My work focuses on responsive web interfaces, role-based systems, database-backed apps, and user-friendly dashboards.
+          </p>
+          <div class="stats reveal">
+            <div>
+              <strong>7.5</strong>
+              <span>CGPA</span>
+            </div>
+            <div>
+              <strong>2023-2026</strong>
+              <span>iMSc IT</span>
+            </div>
+            <div>
+              <strong>Runner-Up</strong>
+              <span>Hackathon Project</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills" id="skills">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>Tools and technologies I use.</h2>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card reveal">
+            <h3>Frontend</h3>
+            <p>HTML5, CSS3, JavaScript, React JS, Next.js, responsive layouts, forms, dashboards, QR scanner UI.</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Backend</h3>
+            <p>Python, Flask, FastAPI, REST APIs, authentication, role-based access, background notifications.</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Database</h3>
+            <p>MySQL, RDBMS concepts, SQLite, MongoDB collections, student/pass/entry data models.</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Tools</h3>
+            <p>VS Code, GitHub, Formik, Yup, QR generation, PDF/report generation, spreadsheet export.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section projects" id="projects">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Project work with real interfaces and practical features.</h2>
+        </div>
+        <div class="featured-projects">
+          <article class="project-card flagship reveal">
+            <div class="project-visual smartpass mock-smartpass" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-topbar">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="mock-dashboard">
+                  <div class="mock-sidebar">
+                    <b>SmartPass</b>
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                  </div>
+                  <div class="mock-content">
+                    <div class="mock-stat-row">
+                      <span>Pending 12</span>
+                      <span>Approved 28</span>
+                    </div>
+                    <div class="mock-pass-card">
+                      <strong>Gate Pass Request</strong>
+                      <small>QR verified entry/exit</small>
+                      <div class="mock-qr"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Final Year Project</p>
+              <h3>Hostel Gate Pass Entry/Exit Management System</h3>
+              <p>
+                A role-based hostel management platform for students, admins, and security staff. Students request passes, admins approve or reject them, and staff verify movement with QR scanning.
+              </p>
+              <ul>
+                <li>React/Next.js frontend with student, admin, and staff dashboards.</li>
+                <li>FastAPI backend with JWT auth, bcrypt password hashing, and MongoDB collections.</li>
+                <li>QR-based gate pass verification, entry logs, room management, and late-return email notifications.</li>
+              </ul>
+              <div class="tag-row">
+                <span>Next.js</span>
+                <span>FastAPI</span>
+                <span>MongoDB</span>
+                <span>QR Flow</span>
+                <span>JWT Auth</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card flagship reveal">
+            <div class="project-visual bloodbank mock-bloodbank" aria-hidden="true">
+              <div class="blood-ui">
+                <div class="blood-hero">
+                  <strong>LifeGrid</strong>
+                  <span>Save Lives</span>
+                </div>
+                <div class="blood-groups">
+                  <b>A+</b>
+                  <b>B+</b>
+                  <b>O+</b>
+                  <b>AB+</b>
+                </div>
+                <div class="blood-form">
+                  <span>Donor Name</span>
+                  <span>Blood Group</span>
+                  <button type="button">Request Blood</button>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Full-Stack Web App</p>
+              <h3>Blood Management System</h3>
+              <p>
+                A blood bank platform for donor registration, blood requests, availability display, and admin request tracking.
+              </p>
+              <ul>
+                <li>Flask API with donor, request, status update, and admin login routes.</li>
+                <li>SQLite database for donor and request records.</li>
+                <li>Responsive frontend with donor forms, request forms, and blood group availability.</li>
+              </ul>
+              <div class="tag-row">
+                <span>Flask</span>
+                <span>SQLite</span>
+                <span>JavaScript</span>
+                <span>HTML/CSS</span>
+                <span>Admin Panel</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card flagship reveal">
+            <div class="project-visual complaint mock-complaint" aria-hidden="true">
+              <div class="complaint-board">
+                <div>
+                  <strong>Submitted</strong>
+                  <span></span>
+                  <span></span>
+                </div>
+                <div>
+                  <strong>In Progress</strong>
+                  <span></span>
+                </div>
+                <div>
+                  <strong>Resolved</strong>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Hackathon Project</p>
+              <h3>Routine Complaint Tracking & Disposal System</h3>
+              <p>
+                A complaint tracking system focused on faster issue submission, progress visibility, and status updates for better communication.
+              </p>
+              <ul>
+                <li>Built for efficient complaint submission and resolution tracking.</li>
+                <li>Achieved Runner-Up position in an inter-department hackathon.</li>
+              </ul>
+              <div class="tag-row">
+                <span>Web App</span>
+                <span>Tracking</span>
+                <span>Hackathon</span>
+                <span>Status Updates</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-heading mini-heading reveal">
+          <p class="eyebrow">Today's Builds</p>
+          <h2>HTML, CSS, and JavaScript practice projects.</h2>
+        </div>
+
+        <div class="mini-project-grid">
+          <article class="mini-project reveal">
+            <div class="mini-visual gallery-mini" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div>
+              <p class="project-type">Task 1</p>
+              <h3>Image Gallery</h3>
+              <p>Responsive gallery with category filters, hover effects, lightbox preview, and next/previous navigation.</p>
+              <div class="tag-row">
+                <span>HTML</span>
+                <span>CSS Grid</span>
+                <span>JavaScript</span>
+              </div>
+              <a class="project-link" href="gallery/index.html">Open project</a>
+            </div>
+          </article>
+
+          <article class="mini-project reveal">
+            <div class="mini-visual calculator-mini" aria-hidden="true">
+              <b>125</b>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div>
+              <p class="project-type">Task 2</p>
+              <h3>Calculator</h3>
+              <p>Basic calculator with arithmetic operations, display screen, clear/delete actions, and keyboard support.</p>
+              <div class="tag-row">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript Logic</span>
+              </div>
+              <a class="project-link" href="calculator/index.html">Open project</a>
+            </div>
+          </article>
+
+          <article class="mini-project reveal">
+            <div class="mini-visual music-mini" aria-hidden="true">
+              <div></div>
+              <span></span>
+              <span></span>
+            </div>
+            <div>
+              <p class="project-type">Task 4</p>
+              <h3>Music Player</h3>
+              <p>Custom music player with playlist, local songs, play/pause, next/previous, progress, volume, and autoplay.</p>
+              <div class="tag-row">
+                <span>Audio API</span>
+                <span>Playlist</span>
+                <span>Volume</span>
+              </div>
+              <a class="project-link" href="music-player/index.html">Open project</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section resume" id="resume">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Resume</p>
+          <h2>Education and certifications.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span>2023-2026</span>
+            <h3>Integrated M.Sc. Information Technology</h3>
+            <p>JG University, Ahmedabad - CGPA 7.5</p>
+          </article>
+          <article class="timeline-item reveal">
+            <span>Schooling</span>
+            <h3>A-One Xavier's School</h3>
+            <p>HSC with 71% and SSC with 81%.</p>
+          </article>
+          <article class="timeline-item reveal">
+            <span>Achievements</span>
+            <h3>Certifications</h3>
+            <p>Certified in Hotel Management Programme (C++) and Food Website (Web Development) at JG University.</p>
+          </article>
+        </div>
+        <a class="resume-link reveal" href="assets/MAHEK-CV.pdf" target="_blank" rel="noreferrer">View full resume</a>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="contact-panel reveal">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Let us build something useful.</h2>
+            <p>Open to internships, entry-level opportunities, and practical web development projects.</p>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:panchalmahek1708@gmail.com">panchalmahek1708@gmail.com</a>
+            <a href="tel:+917016751296">+91 70167 51296</a>
+            <span>Ahmedabad, Gujarat</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

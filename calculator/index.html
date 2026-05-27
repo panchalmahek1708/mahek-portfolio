@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="back-link" href="../index.html">Back to Portfolio</a>
+    <main class="app-shell">
+      <section class="calculator" aria-label="Basic calculator">
+        <div class="display" aria-live="polite">
+          <p class="history" id="history"></p>
+          <output class="screen" id="screen">0</output>
+        </div>
+
+        <div class="keys">
+          <button class="key function" type="button" data-action="clear">AC</button>
+          <button class="key function" type="button" data-action="delete">DEL</button>
+          <button class="key function" type="button" data-action="percent">%</button>
+          <button class="key operator" type="button" data-operator="/">÷</button>
+
+          <button class="key" type="button" data-number="7">7</button>
+          <button class="key" type="button" data-number="8">8</button>
+          <button class="key" type="button" data-number="9">9</button>
+          <button class="key operator" type="button" data-operator="*">×</button>
+
+          <button class="key" type="button" data-number="4">4</button>
+          <button class="key" type="button" data-number="5">5</button>
+          <button class="key" type="button" data-number="6">6</button>
+          <button class="key operator" type="button" data-operator="-">−</button>
+
+          <button class="key" type="button" data-number="1">1</button>
+          <button class="key" type="button" data-number="2">2</button>
+          <button class="key" type="button" data-number="3">3</button>
+          <button class="key operator" type="button" data-operator="+">+</button>
+
+          <button class="key zero" type="button" data-number="0">0</button>
+          <button class="key" type="button" data-number=".">.</button>
+          <button class="key equals" type="button" data-action="equals">=</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

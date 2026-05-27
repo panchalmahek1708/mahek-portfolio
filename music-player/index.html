@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Player</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="back-link" href="../index.html">Back to Portfolio</a>
+    <main class="app-shell">
+      <section class="player" aria-label="Music player">
+        <div class="album-area">
+          <div class="album-art" id="album-art">
+            <span id="album-initial">A</span>
+          </div>
+          <div class="track-info">
+            <p class="eyebrow">Now Playing</p>
+            <h1 id="song-title">Ambient Pulse</h1>
+            <p id="song-artist">Sonic Bloom</p>
+          </div>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="time-row">
+            <span id="current-time">0:00</span>
+            <span id="duration">0:00</span>
+          </div>
+          <input id="progress" class="progress" type="range" min="0" max="100" value="0" aria-label="Song progress" />
+        </div>
+
+        <div class="controls">
+          <button class="icon-button" id="prev" type="button" aria-label="Previous song">⏮</button>
+          <button class="play-button" id="play" type="button" aria-label="Play song">▶</button>
+          <button class="icon-button" id="next" type="button" aria-label="Next song">⏭</button>
+        </div>
+
+        <div class="utility-row">
+          <label class="toggle">
+            <input id="autoplay" type="checkbox" />
+            <span></span>
+            Autoplay
+          </label>
+          <button class="text-button" id="restart" type="button">Restart</button>
+        </div>
+
+        <div class="volume-row">
+          <label for="volume">Volume</label>
+          <input id="volume" class="volume" type="range" min="0" max="100" value="80" aria-label="Volume control" />
+          <span id="volume-value">80%</span>
+        </div>
+
+        <div class="playlist-panel">
+          <div class="playlist-heading">
+            <h2>Playlist</h2>
+            <span id="song-count">3 songs</span>
+          </div>
+          <div class="playlist" id="playlist"></div>
+        </div>
+      </section>
+    </main>
+
+    <audio id="audio"></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
